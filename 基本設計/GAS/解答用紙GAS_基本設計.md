@@ -102,7 +102,7 @@ Apps Script の実行ログには、対象範囲やシート・キャッシュ�
 
 ## 6. 実装の参照先
 
-- [メニュー](../../../../create-answer-paper-gas/src/ActionButtons.js)
-- [セットアップとダイアログ連携](../../../../create-answer-paper-gas/src/AnswerSheetGenerator.js)
-- [パーツ編集パネル](../../../../create-answer-paper-gas/src/PartEditor.html)・[削除確認ダイアログ](../../../../create-answer-paper-gas/src/DeletePartDialog.html)
-- [問題文解析](../../../../create-answer-paper-gas/src/DocumentAnalysis.js)・[作業データ](../../../../create-answer-paper-gas/src/DraftState.js)・[出力更新](../../../../create-answer-paper-gas/src/OutputUpdate.js)
+- [メニュー](../../../../../create-answer-paper-gas/backend/entrypoints/ActionButtons.js)
+- [セットアップ](../../../../../create-answer-paper-gas/backend/setup/SetupSheets.js)・[ダイアログ連携](../../../../../create-answer-paper-gas/backend/entrypoints/Dialogs.js)
+- [パーツ編集パネル](../../../../../create-answer-paper-gas/frontend/html/PartEditor.html)・[削除確認ダイアログ](../../../../../create-answer-paper-gas/frontend/html/DeletePartDialog.html)
+- [問題文解析](../../../../../create-answer-paper-gas/backend/questions/DocumentAnalysis.js)・[配置データ](../../../../../create-answer-paper-gas/backend/sheets/DraftSheet.js)・[出力更新](../../../../../create-answer-paper-gas/backend/output/OutputUpdate.js)
