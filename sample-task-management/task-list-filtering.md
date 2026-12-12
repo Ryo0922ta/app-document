@@ -1,3 +1,9 @@
+---
+type: Exercise
+title: タスク一覧の絞り込みの演習
+description: タスク一覧を状態で絞り込む機能の合格条件と実装手順。
+---
+
 # タスク管理の演習 — 一覧の絞り込み
 
 TypeScript の Hono API と React + Vite の画面をつなぎ、完了・未完了でタスク一覧を絞り込む。選択した条件が React から HTTP のクエリを通り、Hono の一覧取得処理に届くまでを説明できることが目標。

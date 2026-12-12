@@ -1,3 +1,9 @@
+---
+type: Test Specification
+title: タスク一覧の絞り込みのテスト仕様
+description: タスク一覧の絞り込みを確認する API テストと画面テストの仕様。
+---
+
 # テスト仕様書 — タスク一覧の絞り込み（TypeScript）
 
 ## 対象と分担
