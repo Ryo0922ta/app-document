@@ -1,1 +1,2 @@
-# sorce_tree_test
+mainにはマージしない運用でapp-documentを運用する
+各ドキュメントはそれぞれ独立したworktreeとブランチで管理する
