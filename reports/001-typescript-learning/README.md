@@ -23,10 +23,10 @@ coverage: "inline:coverage-json"
 
 **詳細資料**
 
-- [タスク管理アプリ](./01-タスク管理アプリ.md)
-- [読書記録アプリ](./02-読書記録アプリ.md)
-- [テスト設計の工夫](./03-テスト設計の工夫.md)
-- [AI活用と学習環境](./04-AI活用と学習環境.md)
+- [AI活用と学習環境](./01-AI活用と学習環境.md)
+- [タスク管理アプリ](./02-タスク管理アプリ.md)
+- [読書記録アプリ](./03-読書記録アプリ.md)
+- [テスト設計の工夫](./04-テスト設計の工夫.md)
 
 **対象期間**　2026年9月1日〜12月27日　｜　**1on1**　中間報告を1回実施（一部報告済み）
 
@@ -49,13 +49,13 @@ coverage: "inline:coverage-json"
 
 | 開発内容と担当の詳細 | 確認できた成果 | 状況 |
 |---|---|---|
-| [タスク管理アプリ](./01-タスク管理アプリ.md) | 一覧の絞り込みを実装。Vitest 5件、Playwright 2件が成功 | 対象課題を完了 |
-| [読書記録アプリ](./02-読書記録アプリ.md) | タイトルの登録・一覧・詳細・更新・削除を実装。項目拡張後のAPIテストは15件中12件成功 | 3件の失敗を記録。再確認が必要 |
+| [タスク管理アプリ](./02-タスク管理アプリ.md) | 一覧の絞り込みを実装。Vitest 5件、Playwright 2件が成功 | 対象課題を完了 |
+| [読書記録アプリ](./03-読書記録アプリ.md) | タイトルの登録・一覧・詳細・更新・削除を実装。項目拡張後のAPIテストは15件中12件成功 | 3件の失敗を記録。再確認が必要 |
 
 ## 工夫したこと
 
-- [テスト設計の工夫](./03-テスト設計の工夫.md)では、4つの観点での分類と、仕様から検証内容を決めた例を紹介する。
-- [AI活用と学習環境](./04-AI活用と学習環境.md)では、AIの手本から自分で実装するまでの流れと、学習支援用に作成した3つのSkillを紹介する。
+- [テスト設計の工夫](./04-テスト設計の工夫.md)では、4つの観点での分類と、仕様から検証内容を決めた例を紹介する。
+- [AI活用と学習環境](./01-AI活用と学習環境.md)では、AIの手本から自分で実装するまでの流れと、学習支援用に作成した3つのSkillを紹介する。
 
 ## 今後の目標
 
@@ -70,7 +70,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "e17f3ae9a59ba7644b075ea27e1dddb5a80cd041",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "82fef28268e25e81d21bb8cbb4635dcc78d034217967da1090d383eb035839a8",
@@ -95,7 +95,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "25298c7aaee9219d855e4e43ce02b42e097a8f54",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "df322a87a6fa0d38a82ff8b53f39011c2ead3d5dd0f43ade4b04e301d91dc2ce",
@@ -126,7 +126,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "4b159f03fca1afdaf2c720096ed46a6ef8dacac5",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "3b45b93abf0308a1b83eee77b07e2d53815195298e1ce8b429bb799bebe59a1f",
@@ -158,7 +158,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "4b159f03fca1afdaf2c720096ed46a6ef8dacac5",
-    "topic": "01 絞り込み・API・画面テスト",
+    "topic": "02 絞り込み・API・画面テスト",
     "whole_file": false,
     "files": [
       "94c2678652519a33bc50c3a38504c3c5bc7847079659b48bfb419a3f993bcf77",
@@ -189,7 +189,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "c67e847a88c97466e776d56fe7d8a7e70f2186fb",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "9d04c556f72e97aca72fb044c07fdc047208e26209542307a32ac494cea72531",
@@ -215,7 +215,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "c9f822965a76e055dcd1f0a7192898571749fdfd",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "883046b11d8d049636fa9c72821bb8b22aa96d6725bc231c6bac6250909ad184",
@@ -246,7 +246,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "5678af35c92217bcdd5df3838827a37a4ba7294c",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "c4806ec7bccbb56a077704e503f9417917c52aa846b0740cb80a9898fca6d3e7",
@@ -263,7 +263,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "3fd1ea6b679a049c3104647c9073977d86bd87d1",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "c4806ec7bccbb56a077704e503f9417917c52aa846b0740cb80a9898fca6d3e7",
@@ -288,7 +288,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-app",
     "commit": "b9233b667c8a4cfc31de4f8a947c756611825bed",
-    "topic": "01 絞り込み・API・画面テスト",
+    "topic": "02 絞り込み・API・画面テスト",
     "whole_file": false,
     "files": [
       "c4adb92f458a588701f4b72ff613670d09c7b8f8b71645a406c14bd4a8d15190",
@@ -305,7 +305,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-docs",
     "commit": "7525dce2dab2c0b7315483fc49c7587fe4986023",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "a6751b14caa87ff99a81ac3be44864b73697da0535daa43a7e2913d470e74212"
@@ -314,7 +314,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-docs",
     "commit": "85e9578a26df77356a5896502af8eb22737022b4",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "9c5058d215323796eaa69a3b31741ab420b3538978ecbe3cae1691a3653f36ec",
@@ -325,7 +325,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-docs",
     "commit": "0c4d97247eb8b1d24088426890d493acbc75a262",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "3332dd15f73721244acef5872dfa589b25ac0068da3b88c12e5bfedc1d3a8b85",
@@ -335,7 +335,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-docs",
     "commit": "ecbde7b561400ba842b77895d8ba7b7ea75b6c06",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "f9600118db4abcc5f103fbc48699c71f1ba581b2d2074b8cc320c34756a9e692",
@@ -350,7 +350,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-docs",
     "commit": "30d41510e29d9c6537a92f1abcfd41689b61d27c",
-    "topic": "02-03 CRUD・項目拡張・テスト",
+    "topic": "03-04 CRUD・項目拡張・テスト",
     "whole_file": false,
     "files": [
       "f9600118db4abcc5f103fbc48699c71f1ba581b2d2074b8cc320c34756a9e692",
@@ -360,7 +360,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-docs",
     "commit": "30d41510e29d9c6537a92f1abcfd41689b61d27c",
-    "topic": "01 絞り込み・API・画面テスト",
+    "topic": "02 絞り込み・API・画面テスト",
     "whole_file": false,
     "files": [
       "aea6129b3351bd35a18ec4a137b393c78fe0c5da6a7d319c83788f6e9628ac2d",
@@ -370,7 +370,7 @@ coverage: "inline:coverage-json"
   {
     "target": "typescript-docs",
     "commit": "2b226cfc7b1470ab023aacfa6b141fd00ddffe07",
-    "topic": "01 絞り込み・API・画面テスト",
+    "topic": "02 絞り込み・API・画面テスト",
     "whole_file": false,
     "files": [
       "aea6129b3351bd35a18ec4a137b393c78fe0c5da6a7d319c83788f6e9628ac2d",
